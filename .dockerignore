@@ -1,0 +1,10 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile
+Jenkinsfile
+README.md
+node_modules
+*.log
+.env
+.DS_Store
